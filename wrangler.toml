@@ -9,7 +9,7 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "admen-db"
-database_id = "REPLACE_WITH_YOUR_D1_ID"
+database_id = "e06a044f-7db7-4a43-b290-4606697cf6a0"
 
 [[r2_buckets]]
 binding = "BUCKET"
